@@ -1,10 +1,11 @@
-/.Build
-/Build/testing-docker/.env
+.DS_Store
 .cache
+/.idea/
+/.Build/
+/var/
+/Build/testing-docker/.env
 /composer.lock
 /composer.json.testing
 /.php_cs.cache
 /.php-cs-fixer.cache
-.DS_Store
-.idea/
-/var/
+/.tools.env
