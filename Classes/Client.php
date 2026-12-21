@@ -132,7 +132,7 @@ class Client
         if (empty($settings['allowedIps'])) {
             return 'No allowed ips defined';
         }
-        $remoteIp = GeneralUtility::getIndpEnv('REMOTE_ADDR');
+        $remoteIp = $request->getAttribute('normalizedParams')->getRemoteAddress();
         if (!GeneralUtility::cmpIP($remoteIp, $settings['allowedIps'])) {
             return sprintf('IP comparison failed, remote IP: %s!', $remoteIp);
         }
